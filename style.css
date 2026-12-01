@@ -1,0 +1,163 @@
+:root{
+--gold:#d4af37;
+--dark:#07111f;
+--card:#13243f;
+--green:#25D366;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Tahoma,sans-serif;
+}
+
+body{
+background:#07111f;
+color:white;
+line-height:1.8;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+header{
+padding:20px 0;
+border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.brand{
+display:flex;
+align-items:center;
+gap:12px;
+color:var(--gold);
+font-size:28px;
+font-weight:bold;
+}
+
+.brand img{
+height:55px;
+}
+
+.hero{
+text-align:center;
+padding:100px 20px;
+}
+
+.hero h1{
+font-size:64px;
+color:var(--gold);
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:24px;
+max-width:750px;
+margin:auto;
+margin-bottom:30px;
+}
+
+.btn-whatsapp{
+display:inline-block;
+background:var(--green);
+color:white;
+text-decoration:none;
+padding:18px 40px;
+border-radius:12px;
+font-size:22px;
+font-weight:bold;
+}
+
+.services{
+padding:70px 0;
+}
+
+.services h2,
+.features-section h2{
+text-align:center;
+color:var(--gold);
+font-size:40px;
+margin-bottom:40px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:var(--card);
+padding:25px;
+border-radius:15px;
+box-shadow:0 0 15px rgba(0,0,0,.2);
+}
+
+.card h3{
+color:var(--gold);
+margin-bottom:10px;
+}
+
+.features-section{
+padding:80px 0;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.feature{
+background:var(--card);
+padding:25px;
+border-radius:15px;
+text-align:center;
+font-weight:bold;
+}
+
+footer{
+padding:25px;
+text-align:center;
+color:#aaa;
+}
+
+.floating-whatsapp{
+position:fixed;
+left:20px;
+bottom:20px;
+background:var(--green);
+color:white;
+padding:15px 22px;
+text-decoration:none;
+border-radius:50px;
+font-weight:bold;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:38px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+.brand{
+font-size:20px;
+}
+
+.brand img{
+height:45px;
+}
+
+.btn-whatsapp{
+font-size:18px;
+padding:15px 25px;
+}
+
+}
