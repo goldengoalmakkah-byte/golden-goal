@@ -1,210 +1,36 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>الهدف الذهبي للمقاولات</title>
 
-<style>
+<meta name="description"
+content="الهدف الذهبي للمقاولات والتشطيبات والديكورات وأعمال الكهرباء والسباكة والمنازل الذكية">
 
-:root{
---gold:#d4af37;
---dark:#07111f;
---card:#112038;
---green:#25D366;
-}
+<meta name="keywords"
+content="مقاولات, تشطيبات, ديكورات, منازل ذكية, كهرباء, سباكة">
 
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Tahoma,sans-serif;
-}
+<link rel="icon" href="الشعار.jpeg">
 
-body{
-background:#07111f;
-color:white;
-line-height:1.8;
-}
+<link rel="manifest" href="manifest.json">
 
-.container{
-width:90%;
-max-width:1200px;
-margin:auto;
-}
+<link rel="stylesheet" href="style.css">
 
-header{
-padding:20px 0;
-border-bottom:1px solid rgba(255,255,255,.08);
-}
-
-.navbar{
-display:flex;
-justify-content:space-between;
-align-items:center;
-}
-
-.brand{
-display:flex;
-align-items:center;
-gap:12px;
-}
-
-.brand img{
-height:55px;
-width:auto;
-}
-
-.brand-name{
-color:var(--gold);
-font-size:26px;
-font-weight:bold;
-}
-
-.hero{
-padding:100px 20px 80px;
-text-align:center;
-}
-
-.hero h1{
-font-size:68px;
-color:var(--gold);
-margin-bottom:20px;
-}
-
-.hero p{
-font-size:24px;
-max-width:800px;
-margin:auto;
-}
-
-.hero-buttons{
-margin-top:40px;
-}
-
-.whatsapp-btn{
-background:var(--green);
-color:white;
-padding:18px 40px;
-text-decoration:none;
-border-radius:12px;
-font-size:22px;
-font-weight:bold;
-display:inline-block;
-}
-
-.services{
-padding:70px 0;
-}
-
-.title{
-text-align:center;
-font-size:42px;
-color:var(--gold);
-margin-bottom:50px;
-}
-
-.cards{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:25px;
-}
-
-.card{
-background:var(--card);
-padding:30px;
-border-radius:20px;
-transition:.3s;
-}
-
-.card:hover{
-transform:translateY(-6px);
-}
-
-.card h3{
-color:var(--gold);
-margin-bottom:10px;
-}
-
-.why{
-padding:70px 0;
-}
-
-.features{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:20px;
-}
-
-.feature{
-background:var(--card);
-padding:25px;
-border-radius:18px;
-text-align:center;
-font-size:20px;
-font-weight:bold;
-}
-
-.contact{
-background:#0b1728;
-padding:80px 20px;
-text-align:center;
-}
-
-.phone{
-font-size:40px;
-color:var(--gold);
-font-weight:bold;
-margin:20px 0;
-}
-
-footer{
-text-align:center;
-padding:25px;
-color:#999;
-}
-
-.floating{
-position:fixed;
-left:20px;
-bottom:20px;
-background:var(--green);
-color:white;
-padding:15px 22px;
-border-radius:50px;
-text-decoration:none;
-font-weight:bold;
-box-shadow:0 8px 25px rgba(0,0,0,.3);
-}
-
-@media(max-width:768px){
-
-.hero h1{
-font-size:42px;
-}
-
-.hero p{
-font-size:18px;
-}
-
-.phone{
-font-size:28px;
-}
-
-}
-
-</style>
 </head>
 
 <body>
 
 <header>
+
 <div class="container">
 
 <div class="navbar">
 
 <div class="brand">
-<img src="الشعار.jpeg" alt="شعار">
+<img src="الشعار.jpeg" alt="شعار الهدف الذهبي">
 <div class="brand-name">
 الهدف الذهبي للمقاولات
 </div>
@@ -213,22 +39,27 @@ font-size:28px;
 </div>
 
 </div>
+
 </header>
 
 <section class="hero">
+
+<div class="container">
 
 <h1>
 الهدف الذهبي للمقاولات
 </h1>
 
 <p>
-نقدم حلولاً متكاملة في المقاولات العامة والتشطيبات والديكورات وأعمال الكهرباء والسباكة وأنظمة المنازل الذكية بأعلى معايير الجودة والاحترافية.
+نقدم حلولاً متكاملة في المقاولات العامة والتشطيبات
+والديكورات وأعمال الكهرباء والسباكة وأنظمة المنازل
+الذكية بأعلى معايير الجودة والاحترافية.
 </p>
 
 <div class="hero-buttons">
 
 <a
-href="https://wa.me/966580053024"
+href="https://wa.me/966580053024?text=السلام%20عليكم%20أرغب%20في%20الاستفسار%20عن%20خدماتكم"
 target="_blank"
 class="whatsapp-btn">
 
@@ -238,36 +69,90 @@ class="whatsapp-btn">
 
 </div>
 
+</div>
+
 </section>
 
 <section class="services">
 
 <div class="container">
 
-<h2 class="title">
+<h2 class="section-title">
 خدماتنا
 </h2>
 
 <div class="cards">
 
 <div class="card">
-<h3>المقاولات العامة</h3>
-<p>تنفيذ وإدارة المشاريع السكنية والتجارية.</p>
+
+<h3>
+المقاولات العامة
+</h3>
+
+<p>
+تنفيذ وإدارة المشاريع السكنية والتجارية.
+</p>
+
 </div>
 
 <div class="card">
-<h3>التشطيبات والديكورات</h3>
-<p>تشطيبات داخلية وخارجية باحترافية عالية.</p>
+
+<h3>
+التشطيبات والديكورات
+</h3>
+
+<p>
+تشطيبات داخلية وخارجية باحترافية عالية.
+</p>
+
 </div>
 
 <div class="card">
-<h3>الكهرباء والسباكة</h3>
-<p>تنفيذ وصيانة جميع الأنظمة.</p>
+
+<h3>
+الكهرباء والسباكة
+</h3>
+
+<p>
+تنفيذ وصيانة الأنظمة الكهربائية والصحية.
+</p>
+
 </div>
 
 <div class="card">
-<h3>المنازل الذكية</h3>
-<p>حلول تقنية حديثة للتحكم بالمنازل.</p>
+
+<h3>
+أنظمة المنازل الذكية
+</h3>
+
+<p>
+حلول تقنية حديثة للتحكم بالمنازل.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>
+أنظمة المراقبة
+</h3>
+
+<p>
+كاميرات مراقبة وأنظمة أمان متطورة.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>
+الصيانة والترميم
+</h3>
+
+<p>
+معالجة وصيانة وتأهيل المباني والمنشآت.
+</p>
+
 </div>
 
 </div>
@@ -280,16 +165,59 @@ class="whatsapp-btn">
 
 <div class="container">
 
-<h2 class="title">
+<h2 class="section-title">
 لماذا نحن؟
 </h2>
 
 <div class="features">
 
-<div class="feature">✅ جودة عالية</div>
-<div class="feature">✅ التزام بالمواعيد</div>
-<div class="feature">✅ أسعار منافسة</div>
-<div class="feature">✅ فريق متخصص</div>
+<div class="feature">
+✅ جودة عالية
+</div>
+
+<div class="feature">
+✅ أسعار منافسة
+</div>
+
+<div class="feature">
+✅ الالتزام بالمواعيد
+</div>
+
+<div class="feature">
+✅ فريق متخصص
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="why">
+
+<div class="container">
+
+<h2 class="section-title">
+مميزاتنا
+</h2>
+
+<div class="features">
+
+<div class="feature">
+🏆 جودة تنفيذ عالية
+</div>
+
+<div class="feature">
+📍 خدمة مكة المكرمة
+</div>
+
+<div class="feature">
+⚡ سرعة في الإنجاز
+</div>
+
+<div class="feature">
+🤝 متابعة حتى التسليم
+</div>
 
 </div>
 
@@ -299,16 +227,28 @@ class="whatsapp-btn">
 
 <section class="contact">
 
-<h2 class="title">
+<h2 class="section-title">
 تواصل معنا
 </h2>
 
+<p>
+يسعدنا الرد على جميع الاستفسارات
+</p>
+
 <div class="phone">
+
+<a
+href="tel:+966580053024"
+style="color:#d4af37;text-decoration:none;">
+
 05800053024
+
+</a>
+
 </div>
 
 <a
-href="https://wa.me/966580053024"
+href="https://wa.me/966580053024?text=السلام%20عليكم%20أرغب%20في%20الاستفسار%20عن%20خدماتكم"
 target="_blank"
 class="whatsapp-btn">
 
@@ -319,17 +259,21 @@ class="whatsapp-btn">
 </section>
 
 <footer>
+
 © 2026 الهدف الذهبي للمقاولات
+
 </footer>
 
 <a
-href="https://wa.me/966580053024"
+href="https://wa.me/966580053024?text=السلام%20عليكم%20أرغب%20في%20الاستفسار%20عن%20خدماتكم"
 target="_blank"
-class="floating">
+class="floating-whatsapp">
 
 واتساب
 
 </a>
+
+<script src="script.js"></script>
 
 </body>
 </html>
