@@ -3,8 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>مؤسسة الهدف الذهبي للمقاولات والديكورات</title>
+<title>الهدف الذهبي للمقاولات والديكورات</title>
 
 <style>
 *{
@@ -15,14 +14,15 @@ font-family:Tahoma,sans-serif;
 }
 
 body{
-background:#07111f;
+background:#0b1420;
 color:white;
 line-height:1.8;
 }
 
 .hero{
-background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
-url("hero.jpg");
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url('الهدف الذهبي للمقاولات.jpeg');
 background-size:cover;
 background-position:center;
 min-height:100vh;
@@ -30,7 +30,7 @@ display:flex;
 align-items:center;
 justify-content:center;
 text-align:center;
-padding:30px;
+padding:20px;
 }
 
 .hero-content{
@@ -39,34 +39,32 @@ max-width:900px;
 
 .logo{
 width:180px;
+background:white;
+padding:8px;
+border-radius:12px;
 margin-bottom:20px;
 }
 
 h1{
-font-size:55px;
+font-size:58px;
 color:#d4af37;
 margin-bottom:10px;
 }
 
-h2{
-color:#d4af37;
-margin-bottom:20px;
-}
-
-p{
-font-size:20px;
+.subtitle{
+font-size:24px;
+margin-bottom:25px;
 }
 
 .btn{
 display:inline-block;
-margin-top:30px;
 padding:18px 35px;
 background:#25D366;
 color:white;
 text-decoration:none;
 border-radius:10px;
-font-size:20px;
 font-weight:bold;
+font-size:20px;
 }
 
 .section{
@@ -78,21 +76,21 @@ margin:auto;
 .section-title{
 text-align:center;
 font-size:40px;
-margin-bottom:50px;
+margin-bottom:40px;
 color:#d4af37;
 }
 
-.grid{
+.services{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-gap:25px;
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
 }
 
 .card{
-background:#0e1a2d;
+background:#162335;
 padding:25px;
 border-radius:15px;
-box-shadow:0 0 15px rgba(212,175,55,.15);
 }
 
 .card h3{
@@ -100,52 +98,50 @@ color:#d4af37;
 margin-bottom:10px;
 }
 
-.features{
+.gallery{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
-gap:20px;
-text-align:center;
+grid-template-columns:
+repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
 }
 
-.feature{
-background:#111f35;
-padding:20px;
-border-radius:12px;
-font-size:18px;
+.gallery img{
+width:100%;
+border-radius:16px;
 }
 
 .contact{
-text-align:center;
-background:#0b1728;
+background:#111c2e;
 padding:70px 20px;
+text-align:center;
 }
 
 .phone{
-font-size:48px;
+font-size:40px;
 font-weight:bold;
 color:#d4af37;
-margin:20px 0;
+margin:25px 0;
 }
 
 footer{
-background:#050c16;
-padding:25px;
+background:#09101a;
+padding:20px;
 text-align:center;
-color:#ccc;
+color:#bbb;
 }
 
 @media(max-width:768px){
 
 h1{
-font-size:35px;
+font-size:38px;
+}
+
+.subtitle{
+font-size:18px;
 }
 
 .phone{
-font-size:32px;
-}
-
-p{
-font-size:17px;
+font-size:28px;
 }
 
 }
@@ -158,19 +154,22 @@ font-size:17px;
 
 <div class="hero-content">
 
-<img src="logo.png" class="logo">
+<img src="الشعار.jpeg" class="logo">
 
-<h1>مؤسسة الهدف الذهبي</h1>
+<h1>
+الهدف الذهبي للمقاولات
+</h1>
 
-<h2>للمقاولات والديكورات</h2>
-
-<p>
+<div class="subtitle">
 معنا... بيتك أذكى وحياتك أسهل
-</p>
+</div>
 
 <p>
-تصميم • تنفيذ • إشراف
+مؤسسة متخصصة في المقاولات العامة والديكورات
+وأنظمة المنازل الذكية والتشطيبات.
 </p>
+
+<br>
 
 <a class="btn"
 href="https://wa.me/966580053024"
@@ -190,36 +189,36 @@ target="_blank">
 خدماتنا
 </h2>
 
-<div class="grid">
+<div class="services">
 
 <div class="card">
 <h3>المقاولات العامة</h3>
-<p>تنفيذ جميع أعمال المقاولات باحترافية عالية.</p>
+<p>تنفيذ المشاريع السكنية والتجارية.</p>
 </div>
 
 <div class="card">
-<h3>أعمال البناء والتشطيب</h3>
-<p>تشطيبات داخلية وخارجية بأعلى المعايير.</p>
-</div>
-
-<div class="card">
-<h3>أعمال الدهانات والديكور</h3>
-<p>تصاميم عصرية ولمسات فاخرة للمنازل والمكاتب.</p>
-</div>
-
-<div class="card">
-<h3>الكهرباء والسباكة</h3>
-<p>تركيب وصيانة جميع الأنظمة الكهربائية والصحية.</p>
+<h3>التشطيبات والديكورات</h3>
+<p>تشطيبات احترافية داخلية وخارجية.</p>
 </div>
 
 <div class="card">
 <h3>أنظمة المنازل الذكية</h3>
-<p>التحكم بالإضاءة والتكييف والأجهزة الذكية.</p>
+<p>حلول حديثة للتحكم بالمرافق المنزلية.</p>
 </div>
 
 <div class="card">
-<h3>أنظمة المراقبة</h3>
-<p>كاميرات مراقبة وأنظمة حماية متطورة.</p>
+<h3>الكهرباء والسباكة</h3>
+<p>تركيب وصيانة الأنظمة الكهربائية والصحية.</p>
+</div>
+
+<div class="card">
+<h3>كاميرات المراقبة</h3>
+<p>أنظمة أمان ومراقبة متطورة.</p>
+</div>
+
+<div class="card">
+<h3>الترميم والصيانة</h3>
+<p>خدمات صيانة وترميم للمنازل والمنشآت.</p>
 </div>
 
 </div>
@@ -229,26 +228,14 @@ target="_blank">
 <section class="section">
 
 <h2 class="section-title">
-لماذا نحن؟
+أعمالنا
 </h2>
 
-<div class="features">
+<div class="gallery">
 
-<div class="feature">
-✅ جودة عالية
-</div>
+<img src="الهدف الذهبي للمقاولات.jpeg">
 
-<div class="feature">
-✅ أسعار مناسبة
-</div>
-
-<div class="feature">
-✅ الالتزام بالمواعيد
-</div>
-
-<div class="feature">
-✅ تنفيذ احترافي
-</div>
+<img src="2-الهدف الذهبي للمقاولات.jpeg">
 
 </div>
 
@@ -261,7 +248,7 @@ target="_blank">
 </h2>
 
 <p>
-شريكك الموثوق في تنفيذ مشاريعك
+نحن جاهزون لخدمتكم والإجابة على جميع الاستفسارات
 </p>
 
 <div class="phone">
@@ -271,7 +258,9 @@ target="_blank">
 <a class="btn"
 href="https://wa.me/966580053024"
 target="_blank">
-راسلنا عبر واتساب
+
+طلب استشارة مجانية
+
 </a>
 
 </section>
