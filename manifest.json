@@ -1,7 +1,7 @@
 {
   "name": "الهدف الذهبي للمقاولات",
   "short_name": "الهدف الذهبي",
-  "start_url": ".",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#07111f",
   "theme_color": "#d4af37",
