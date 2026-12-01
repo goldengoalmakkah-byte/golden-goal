@@ -1,17 +1,23 @@
-window.addEventListener("load", () => {
-  document.body.classList.add("loaded");
-});
+document.addEventListener("DOMContentLoaded", () => {
 
 const cards = document.querySelectorAll(".card");
 
 const observer = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if(entry.isIntersecting){
-      entry.target.classList.add("show");
-    }
-  });
+
+entries.forEach(entry => {
+
+if(entry.isIntersecting){
+
+entry.target.classList.add("show");
+
+}
+
+});
+
 });
 
 cards.forEach(card => {
-  observer.observe(card);
+observer.observe(card);
+});
+
 });
