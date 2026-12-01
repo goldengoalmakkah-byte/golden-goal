@@ -1,1 +1,34 @@
+.card{
+opacity:0;
+transform:translateY(40px);
+transition:.7s;
+}
 
+.card.show{
+opacity:1;
+transform:translateY(0);
+}
+
+.whatsapp-btn{
+transition:.3s;
+}
+
+.whatsapp-btn:hover{
+transform:scale(1.05);
+}
+
+.hero h1{
+animation:fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
