@@ -3,15 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>الهدف الذهبي للمقاولات</title>
 
 <style>
 
 :root{
 --gold:#d4af37;
---dark:#081321;
---dark2:#0f1d31;
+--dark:#07111f;
+--card:#112038;
 --green:#25D366;
 }
 
@@ -23,13 +22,9 @@ font-family:Tahoma,sans-serif;
 }
 
 body{
-background:linear-gradient(180deg,#06101d,#0b1a2d);
+background:#07111f;
 color:white;
-}
-
-.navbar{
-padding:20px 0;
-border-bottom:1px solid rgba(255,255,255,.08);
+line-height:1.8;
 }
 
 .container{
@@ -38,32 +33,37 @@ max-width:1200px;
 margin:auto;
 }
 
+header{
+padding:20px 0;
+border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
 .brand{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.brand img{
+height:55px;
+width:auto;
+}
+
+.brand-name{
 color:var(--gold);
-font-size:28px;
+font-size:26px;
 font-weight:bold;
-text-align:right;
 }
 
 .hero{
-min-height:85vh;
-display:flex;
-align-items:center;
-justify-content:center;
+padding:100px 20px 80px;
 text-align:center;
-padding:40px 20px;
-}
-
-.hero-content{
-max-width:900px;
-}
-
-.logo{
-width:180px;
-margin-bottom:25px;
-filter:
-drop-shadow(0 0 15px rgba(212,175,55,.35))
-drop-shadow(0 0 35px rgba(212,175,55,.20));
 }
 
 .hero h1{
@@ -74,56 +74,51 @@ margin-bottom:20px;
 
 .hero p{
 font-size:24px;
-line-height:1.8;
-max-width:850px;
+max-width:800px;
 margin:auto;
 }
 
-.buttons{
+.hero-buttons{
 margin-top:40px;
-display:flex;
-justify-content:center;
-gap:15px;
-flex-wrap:wrap;
 }
 
-.btn-whatsapp{
+.whatsapp-btn{
 background:var(--green);
 color:white;
 padding:18px 40px;
+text-decoration:none;
 border-radius:12px;
 font-size:22px;
 font-weight:bold;
-text-decoration:none;
-transition:.3s;
-}
-
-.btn-whatsapp:hover{
-transform:translateY(-3px);
+display:inline-block;
 }
 
 .services{
-padding:80px 0;
+padding:70px 0;
 }
 
-.section-title{
+.title{
 text-align:center;
 font-size:42px;
 color:var(--gold);
 margin-bottom:50px;
 }
 
-.grid{
+.cards{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
 gap:25px;
 }
 
 .card{
-background:var(--dark2);
-padding:25px;
-border-radius:18px;
-border:1px solid rgba(255,255,255,.05);
+background:var(--card);
+padding:30px;
+border-radius:20px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
 }
 
 .card h3{
@@ -132,7 +127,7 @@ margin-bottom:10px;
 }
 
 .why{
-padding:40px 0 80px;
+padding:70px 0;
 }
 
 .features{
@@ -142,44 +137,44 @@ gap:20px;
 }
 
 .feature{
-background:var(--dark2);
+background:var(--card);
 padding:25px;
 border-radius:18px;
 text-align:center;
-font-size:18px;
+font-size:20px;
 font-weight:bold;
 }
 
 .contact{
+background:#0b1728;
 padding:80px 20px;
 text-align:center;
-background:#0b1627;
 }
 
 .phone{
-font-size:38px;
-font-weight:bold;
+font-size:40px;
 color:var(--gold);
+font-weight:bold;
 margin:20px 0;
 }
 
-.footer{
+footer{
 text-align:center;
-padding:20px;
+padding:25px;
 color:#999;
 }
 
-.floating-whatsapp{
+.floating{
 position:fixed;
 left:20px;
 bottom:20px;
-background:#25D366;
+background:var(--green);
 color:white;
 padding:15px 22px;
 border-radius:50px;
 text-decoration:none;
 font-weight:bold;
-box-shadow:0 8px 25px rgba(0,0,0,.35);
+box-shadow:0 8px 25px rgba(0,0,0,.3);
 }
 
 @media(max-width:768px){
@@ -192,10 +187,6 @@ font-size:42px;
 font-size:18px;
 }
 
-.logo{
-width:130px;
-}
-
 .phone{
 font-size:28px;
 }
@@ -204,44 +195,46 @@ font-size:28px;
 
 </style>
 </head>
+
 <body>
 
-<div class="navbar">
+<header>
 <div class="container">
+
+<div class="navbar">
+
 <div class="brand">
+<img src="الشعار.jpeg" alt="شعار">
+<div class="brand-name">
 الهدف الذهبي للمقاولات
 </div>
 </div>
+
 </div>
 
+</div>
+</header>
+
 <section class="hero">
-
-<div class="hero-content">
-
-<img src="الشعار.jpeg" class="logo" alt="شعار الهدف الذهبي">
 
 <h1>
 الهدف الذهبي للمقاولات
 </h1>
 
 <p>
-نقدم حلولاً متكاملة في المقاولات العامة والتشطيبات والديكورات
-وأعمال الكهرباء والسباكة وأنظمة المنازل الذكية
-بأعلى معايير الجودة والاحترافية.
+نقدم حلولاً متكاملة في المقاولات العامة والتشطيبات والديكورات وأعمال الكهرباء والسباكة وأنظمة المنازل الذكية بأعلى معايير الجودة والاحترافية.
 </p>
 
-<div class="buttons">
+<div class="hero-buttons">
 
 <a
 href="https://wa.me/966580053024"
 target="_blank"
-class="btn-whatsapp">
+class="whatsapp-btn">
 
 📱 تواصل عبر واتساب
 
 </a>
-
-</div>
 
 </div>
 
@@ -251,11 +244,11 @@ class="btn-whatsapp">
 
 <div class="container">
 
-<h2 class="section-title">
+<h2 class="title">
 خدماتنا
 </h2>
 
-<div class="grid">
+<div class="cards">
 
 <div class="card">
 <h3>المقاولات العامة</h3>
@@ -268,23 +261,13 @@ class="btn-whatsapp">
 </div>
 
 <div class="card">
-<h3>المنازل الذكية</h3>
-<p>حلول حديثة للتحكم والإدارة الذكية للمنازل.</p>
-</div>
-
-<div class="card">
 <h3>الكهرباء والسباكة</h3>
-<p>تركيب وصيانة الأنظمة الكهربائية والصحية.</p>
+<p>تنفيذ وصيانة جميع الأنظمة.</p>
 </div>
 
 <div class="card">
-<h3>أنظمة المراقبة</h3>
-<p>كاميرات مراقبة وأنظمة أمان متطورة.</p>
-</div>
-
-<div class="card">
-<h3>الصيانة والترميم</h3>
-<p>معالجة وتأهيل وصيانة المباني والمنشآت.</p>
+<h3>المنازل الذكية</h3>
+<p>حلول تقنية حديثة للتحكم بالمنازل.</p>
 </div>
 
 </div>
@@ -297,15 +280,15 @@ class="btn-whatsapp">
 
 <div class="container">
 
-<h2 class="section-title">
+<h2 class="title">
 لماذا نحن؟
 </h2>
 
 <div class="features">
 
 <div class="feature">✅ جودة عالية</div>
+<div class="feature">✅ التزام بالمواعيد</div>
 <div class="feature">✅ أسعار منافسة</div>
-<div class="feature">✅ الالتزام بالمواعيد</div>
 <div class="feature">✅ فريق متخصص</div>
 
 </div>
@@ -316,7 +299,7 @@ class="btn-whatsapp">
 
 <section class="contact">
 
-<h2 class="section-title">
+<h2 class="title">
 تواصل معنا
 </h2>
 
@@ -327,22 +310,22 @@ class="btn-whatsapp">
 <a
 href="https://wa.me/966580053024"
 target="_blank"
-class="btn-whatsapp">
+class="whatsapp-btn">
 
-راسلنا عبر واتساب
+إرسال رسالة واتساب
 
 </a>
 
 </section>
 
-<div class="footer">
+<footer>
 © 2026 الهدف الذهبي للمقاولات
-</div>
+</footer>
 
 <a
 href="https://wa.me/966580053024"
 target="_blank"
-class="floating-whatsapp">
+class="floating">
 
 واتساب
 
